@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /team
+
+Sitemap: https://the-project-us-network-ten.vercel.app/sitemap.xml

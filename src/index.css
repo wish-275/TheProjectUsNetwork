@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #FAF7FC;
+    --bg-card: #FFFFFF;
+    --bg-card-soft: #F2ECF9;
+    --ink-primary: #231B2E;
+    --ink-muted: #5F5570;
+    --border-zine: #E3DAF0;
+    --accent-purple: #7C4DBA;
+    --accent-plum: #6D1D8E;
+    --accent-lavender: #B8A9E6;
+  }
+
+  .dark {
+    --bg-canvas: #15121D;
+    --bg-card: #1E1A29;
+    --bg-card-soft: #272136;
+    --ink-primary: #F2ECF9;
+    --ink-muted: #B6ABC9;
+    --border-zine: #352D48;
+    --accent-purple: #A78BFA;
+    --accent-plum: #B8A9E6;
+    --accent-lavender: #B8A9E6;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    min-height: 100vh;
+    transition: background-color 180ms ease, color 180ms ease;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Dyslexia-Friendly wide-spaced mode */
+html.dyslexia-font body,
+html.dyslexia-font button,
+html.dyslexia-font input,
+html.dyslexia-font textarea,
+html.dyslexia-font select {
+  font-family: 'Lexend', 'Plus Jakarta Sans', sans-serif !important;
+  letter-spacing: 0.045em;
+  word-spacing: 0.14em;
+  line-height: 1.75;
+}
+
+/* Subtle paper grain overlay (disabled in data-saver mode) */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+}
+
+html.data-saver .paper-grain {
+  background-image: none;
+}
+
+html.data-saver *,
+html.data-saver *::before,
+html.data-saver *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Index card container motif */
+.zine-card {
+  background-color: var(--bg-card);
+  border: 1.5px solid var(--border-zine);
+  border-radius: 20px;
+}
+
+.zine-card-soft {
+  background-color: var(--bg-card-soft);
+  border: 1.5px solid var(--border-zine);
+  border-radius: 20px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes doodleFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.doodle-fade-in {
+  opacity: 0;
+  animation: doodleFadeIn 720ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}

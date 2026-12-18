@@ -1,0 +1,6 @@
+{
+  "name": "The Project Us Network",
+  "description": "a free, anonymous peer-support space built by teenagers, for teenagers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

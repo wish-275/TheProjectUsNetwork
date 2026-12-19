@@ -4,12 +4,11 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'kaawya',
     name: 'Kaawya',
-    age: 15,
-    pronouns: 'she/her',
-    role: 'co-founder · peer listener',
+    age: 17,
+    role: 'co-founder · execution director',
     pin: '1111',
-    bio: "you can talk to me about feeling stressed over school, comparing yourself to everyone else, friend drama, or when it's late and your brain just won't quiet down. zero judgment here.",
-    topics: ['school stress', 'friend stuff', 'overthinking'],
+    bio: "you can talk to me about feeling left out or judged, being introverted and trying to find your people, study stress, or just wanting a quiet, friendly chat where you don't have to pretend everything's fine.",
+    topics: ['feeling left out', 'study stress', 'finding your people'],
     status: 'tonight',
     accent: 'sage',
   },
@@ -18,7 +17,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     name: 'Dwisha',
     age: 14,
     pronouns: 'she/her',
-    role: 'co-founder · peer listener',
+    role: 'co-founder · outreach director',
     pin: '2222',
     bio: "message me anytime if school is wearing you out, you're tired from juggling everything, or you just want a chill late-night vent with someone who'll listen instead of lecturing you.",
     topics: ['school stress', 'late-night vents', 'just chatting'],
@@ -65,20 +64,19 @@ export const ABOUT_CREW_CARDS: AboutCrewCard[] = [
   {
     id: 'kaawya',
     name: 'Kaawya',
-    age: 15,
-    pronouns: 'she/her',
-    roleLabel: 'co-founder · peer listener',
+    age: 17,
+    roleLabel: 'co-founder · execution director',
     aboutMe:
-      "i'm a sophomore who spends way too much time sketching in notebook margins, listening to lo-fi playlists, and trying to stay on top of bio homework.",
+      "I am Kaawya, a 17-year-old Indian. I'm into reading, writing, and studying, and I was the typical introverted nerd until I met the right place and the right people.",
     whyIDoThis:
-      'i helped start this because at 1am you usually just want another teenager to say "hey, i get it" without making things weird or clinical.',
+      'With a sense of social discrimination that arose at that early age settled by people whom I cherish, I am the co-founder and execution director of Project Us Network.',
   },
   {
     id: 'dwisha',
     name: 'Dwisha',
     age: 14,
     pronouns: 'she/her',
-    roleLabel: 'co-founder · peer listener',
+    roleLabel: 'co-founder · outreach director',
     aboutMe:
       'usually up way too late with tea or coffee, headphones on, putting off homework. between sketching in my notebook, journaling, cozy games, reading, or getting out for sports, i get how chaotic school stress feels when everyone acts totally fine.',
     whyIDoThis:
@@ -426,7 +424,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'how fast do you reply?',
-    a: "honestly, we aren't an instant live chat. we're real teenagers (14–16) with school, homework, exams, and sleep. sometimes someone replies in 20 minutes, and sometimes it takes until the next evening. if you need someone right this second, check the helplines in the footer.",
+    a: "honestly, we aren't an instant live chat. we're real teenagers (14–17) with school, homework, exams, and sleep. sometimes someone replies in 20 minutes, and sometimes it takes until the next evening. if you need someone right this second, check the helplines in the footer.",
   },
   {
     q: 'are you therapists or counselors?',

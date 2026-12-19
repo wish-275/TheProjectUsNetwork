@@ -107,11 +107,11 @@ export const TeamPortalPage: React.FC<TeamPortalPageProps> = ({
 
         <div className="zine-card p-6 sm:p-7 space-y-6">
           <div className="flex items-start gap-3.5">
-            <span className="h-11 w-14 rounded-xl bg-white p-1 border border-[#E3DAF0] dark:border-[#352D48] flex items-center justify-center overflow-hidden shrink-0">
+            <span className="h-11 w-14 dark:rounded-xl dark:bg-white dark:p-1 dark:border dark:border-[#352D48] flex items-center justify-center overflow-hidden shrink-0">
               <img
                 src="/assets/aistudio/image_4d4921fe.png"
                 alt="The Project Us Network logo"
-                className="w-full h-full object-contain"
+                className="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal"
               />
             </span>
             <div className="space-y-1">

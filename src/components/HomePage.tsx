@@ -30,31 +30,45 @@ export const HomePage: React.FC<HomePageProps> = ({
   return (
     <div className="space-y-10 sm:space-y-12">
       {/* Hero */}
-      <section className="pt-2 sm:pt-4 space-y-5">
-        <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-[#231B2E] dark:text-[#F2ECF9] max-w-2xl leading-[1.12] [text-wrap:balance]">
-          {t.heroTitle}
-        </h1>
+      <section className="pt-2 sm:pt-4 flex flex-col md:flex-row md:items-center md:justify-between gap-6 lg:gap-10">
+        <div className="space-y-5 flex-1 min-w-0">
+          <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-[#231B2E] dark:text-[#F2ECF9] max-w-2xl leading-[1.12] [text-wrap:balance]">
+            {t.heroTitle}
+          </h1>
 
-        <p className="text-base sm:text-lg text-[#5F5570] dark:text-[#C8BED8] max-w-2xl leading-relaxed">
-          {t.heroSub}
-        </p>
+          <p className="text-base sm:text-lg text-[#5F5570] dark:text-[#C8BED8] max-w-2xl leading-relaxed">
+            {t.heroSub}
+          </p>
 
-        {/* Smart Auto-Return Banner (only shown if user has already started a chat) */}
-        {activeThread && teammateName && (
-          <div className="pt-1">
-            <button
-              type="button"
-              onClick={() => onNavigate({ page: 'chat', threadId: activeThread.id })}
-              className="px-4 py-2.5 rounded-2xl border-[1.5px] border-[#9B7EDB] bg-[#EFE9FA] dark:bg-[#272136] text-[#231B2E] dark:text-[#F2ECF9] text-xs sm:text-sm font-semibold text-start hover:border-[#6D1D8E] transition-colors"
-            >
-              {t.welcomeBackPrefix}{' '}
-              <span className="underline underline-offset-4 text-[#6D1D8E] dark:text-[#C7B3F2]">
-                {teammateName}
-              </span>{' '}
-              {t.welcomeBackMid} ({t.welcomeBackAction})
-            </button>
-          </div>
-        )}
+          {/* Smart Auto-Return Banner (only shown if user has already started a chat) */}
+          {activeThread && teammateName && (
+            <div className="pt-1">
+              <button
+                type="button"
+                onClick={() => onNavigate({ page: 'chat', threadId: activeThread.id })}
+                className="px-4 py-2.5 rounded-2xl border-[1.5px] border-[#9B7EDB] bg-[#EFE9FA] dark:bg-[#272136] text-[#231B2E] dark:text-[#F2ECF9] text-xs sm:text-sm font-semibold text-start hover:border-[#6D1D8E] transition-colors"
+              >
+                {t.welcomeBackPrefix}{' '}
+                <span className="underline underline-offset-4 text-[#6D1D8E] dark:text-[#C7B3F2]">
+                  {teammateName}
+                </span>{' '}
+                {t.welcomeBackMid} ({t.welcomeBackAction})
+              </button>
+            </div>
+          )}
+        </div>
+
+        {/* Hero brand illustration occupying open desktop right-hand space */}
+        <div
+          className="hidden md:flex shrink-0 items-center justify-center md:w-52 lg:w-64 dark:rounded-3xl dark:bg-white dark:p-4 dark:shadow-sm"
+          aria-hidden="true"
+        >
+          <img
+            src="/assets/aistudio/image_4d4921fe.png"
+            alt=""
+            className="w-full h-auto object-contain mix-blend-multiply dark:mix-blend-normal"
+          />
+        </div>
       </section>
 
       {/* Two Main Action Cards */}

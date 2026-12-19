@@ -487,10 +487,6 @@ export default function App() {
       <TopBar
         route={route}
         onNavigate={navigate}
-        lang={lang}
-        onChangeLang={setLang}
-        vibe={vibe}
-        onUpdateVibe={setVibe}
         t={t}
         onQuickExit={handleQuickExit}
         escPromptActive={escPromptActive}
@@ -605,7 +601,15 @@ export default function App() {
         )}
       </main>
 
-      <CrisisFooter t={t} onNavigate={navigate} />
+      <CrisisFooter
+        t={t}
+        route={route}
+        onNavigate={navigate}
+        lang={lang}
+        onChangeLang={setLang}
+        vibe={vibe}
+        onUpdateVibe={setVibe}
+      />
 
       <MobileBottomBar route={route} onNavigate={navigate} t={t} />
 
